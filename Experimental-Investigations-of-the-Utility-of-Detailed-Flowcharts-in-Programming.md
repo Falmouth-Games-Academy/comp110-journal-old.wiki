@@ -5,5 +5,12 @@ The introduction of this text takes time to reflect on the initial views and men
 
 They then go on to show how others in the field had a differing opinion about the usefulness of a flowchart.
 
->"find no evidence that the original coding plus flow diagrams is any easier to understand than the original coding itself except to the original programmer." - [Gerald M. Weinberg] (http://www.goodreads.com/author/show/174075.Gerald_M_Weinberg)  
+>"find no evidence that the original coding plus flow diagrams is any easier to understand than the original coding itself except to the original programmer." - [Gerald M. Weinberg] (http://www.goodreads.com/author/show/174075.Gerald_M_Weinberg) 
+
+#Experiments
+In all five of the experiments, whether testing the composition, comprehension, debugging and/or modification skills in university students, they found no significant positive or negative advantages in the use of flowcharts. In one sample, the non-flowchart group outperformed those using flowcharts. It was also observed, in experiment 2, that the subjects rarely made use of the provided flowcharts.
+ 
+#Impressions
+It seems that whilst flowcharts may be of help with high-level composition, they do not enhance an individual’s comprehension of a programming task. Therefore, it may be possible for individuals to write the program and one’s similar, but transferring their knowledge to other coding tasks may be hindered by a lack of understanding at a lower level.
+
 
