@@ -1,6 +1,6 @@
 Welcome to the comp110-journal wiki!
 
-
+### Assigned Reading pages
 [First Journal](https://github.com/Falmouth-Games-Academy/comp110-journal/wiki/When-does-a-physical-system-compute%3F)
 
 
