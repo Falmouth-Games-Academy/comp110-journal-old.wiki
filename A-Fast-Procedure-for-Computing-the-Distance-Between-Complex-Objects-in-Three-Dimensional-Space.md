@@ -6,7 +6,7 @@ Can be applied to a "complex family of shape models"
 
 "Objects are subject to changes in position and orientation", such as in video games
 
-BibTeX cite courtesy of Google Scholar
+#BibTeX cite courtesy of Google Scholar
 
 @article{gilbert1988fast,
   title={A fast procedure for computing the distance between complex objects in three-dimensional space},
