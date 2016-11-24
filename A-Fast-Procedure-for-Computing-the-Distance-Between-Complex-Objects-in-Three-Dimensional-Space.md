@@ -6,3 +6,16 @@ Can be applied to a "complex family of shape models"
 
 "Objects are subject to changes in position and orientation", such as in video games
 
+BibTeX cite courtesy of Google Scholar
+
+@article{gilbert1988fast,
+  title={A fast procedure for computing the distance between complex objects in three-dimensional space},
+  author={Gilbert, Elmer G and Johnson, Daniel W and Keerthi, S Sathiya},
+  journal={IEEE Journal on Robotics and Automation},
+  volume={4},
+  number={2},
+  pages={193--203},
+  year={1988},
+  publisher={IEEE}
+}
+
