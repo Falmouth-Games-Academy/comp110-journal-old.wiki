@@ -1,4 +1,4 @@
-#When does a physical system compute?
+#[When does a physical system compute?] (http://rspa.royalsocietypublishing.org/content/royprsa/470/2169/20140182.full.pdf)
 
 #Topics Covered
 What defines a computer and a computation?
