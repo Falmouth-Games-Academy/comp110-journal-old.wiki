@@ -13,4 +13,16 @@ In all five of the experiments, whether testing the composition, comprehension, 
 #Impressions
 It seems that whilst flowcharts may be of help with high-level composition, they do not enhance an individual’s comprehension of a programming task. Therefore, it may be possible for individuals to write the program and one’s similar, but transferring their knowledge to other coding tasks may be hindered by a lack of understanding at a lower level. More experiments with professional programmers who have a better understanding of flowcharts may provide a different result.
 
+BibTeX cite courtesy of Google Scholar
+
+@article{shneiderman1977experimental,
+  title={Experimental investigations of the utility of detailed flowcharts in programming},
+  author={Shneiderman, Ben and Mayer, Richard and McKay, Don and Heller, Peter},
+  journal={Communications of the ACM},
+  volume={20},
+  number={6},
+  pages={373--381},
+  year={1977},
+  publisher={ACM}
+}
 
