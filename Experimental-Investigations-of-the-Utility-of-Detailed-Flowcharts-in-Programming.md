@@ -1,4 +1,4 @@
-#Introduction  
+#[Introduction] (http://dl.acm.org.ezproxy.falmouth.ac.uk/ft_gateway.cfm?id=359610&ftid=45482&dwn=1&#URLTOKEN#)  
 The introduction of this text takes time to reflect on the initial views and mentality around the use of flowcharts in programming. They speak about how programmers originally held the concept that without a core understanding of flowcharts a programmer or any person would be unable to see problems before they arrived, understand the problem or figure out how to deal with them.  
 
 >"The person who cannot flowchart cannot anticipate a problem, analyze the problem, plan the solution, or solve the problem." - [Marilyn Bohl](http://www.goodreads.com/author/show/94593.Marilyn_Bohl)  
