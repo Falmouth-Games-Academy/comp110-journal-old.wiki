@@ -17,8 +17,8 @@ Since we're using new terms to describe history, I supposed you could consider t
   publisher={ACM}
 }
 
-[1] Wikipedia contributors. Considered harmful. Wikipedia, The Free Encyclopedia. May 29, 2016, 03:00 UTC. Available at: https://en.wikipedia.org/w/index.php?title=Considered_harmful&oldid=722585573. Accessed November 26, 2016.
-[2] Stackoverflow contributors. Letter O considered harmful?. Feb 1, 2016, 18:13 UTC. Available at: http://stackoverflow.com/questions/3902239/letter-o-considered-harmful. Accessed November 26, 2016.
-[3] Frank Rubin (March 1987). ""GOTO Considered Harmful" Considered Harmful" (https://web.archive.org/web/20090320002214/http://www.ecn.purdue.edu/ParaMount/papers/rubin87goto.pdf). Communications of the ACM. 30 (3): 195–196. doi:10.1145/214748.315722. Archived from the original (PDF) on March 20, 2009.
-[4] Donald Moore; Chuck Musciano; Michael J. Liebhaber; Steven F. Lott; Lee Starr (May 1987). "" 'GOTO Considered Harmful' Considered Harmful" Considered Harmful?" (http://cacm.acm.org/magazines/1987/5/10097-acm-forum/abstract). Communications of the ACM. 30 (5): 351–355. doi:10.1145/22899.315729.
-[5] Eric A. Meyer. "Considered harmful essays considered harmful". http://meyerweb.com/eric/comment/chech.html
+[1] Wikipedia contributors. Considered harmful. Wikipedia, The Free Encyclopedia. May 29, 2016, 03:00 UTC. Available at: https://en.wikipedia.org/w/index.php?title=Considered_harmful&oldid=722585573. Accessed November 26, 2016.<br/>
+[2] Stackoverflow contributors. Letter O considered harmful?. Feb 1, 2016, 18:13 UTC. Available at: http://stackoverflow.com/questions/3902239/letter-o-considered-harmful. Accessed November 26, 2016.<br/>
+[3] Frank Rubin (March 1987). ""GOTO Considered Harmful" Considered Harmful" (https://web.archive.org/web/20090320002214/http://www.ecn.purdue.edu/ParaMount/papers/rubin87goto.pdf). Communications of the ACM. 30 (3): 195–196. doi:10.1145/214748.315722. Archived from the original (PDF) on March 20, 2009.<br/>
+[4] Donald Moore; Chuck Musciano; Michael J. Liebhaber; Steven F. Lott; Lee Starr (May 1987). "" 'GOTO Considered Harmful' Considered Harmful" Considered Harmful?" (http://cacm.acm.org/magazines/1987/5/10097-acm-forum/abstract). Communications of the ACM. 30 (5): 351–355. doi:10.1145/22899.315729.<br/>
+[5] Eric A. Meyer. "Considered harmful essays considered harmful". http://meyerweb.com/eric/comment/chech.html<br/>
