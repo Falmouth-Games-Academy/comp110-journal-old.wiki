@@ -3,6 +3,7 @@ Welcome to the comp110-journal wiki!
 ### Assigned Reading pages
 [First Journal](https://github.com/Falmouth-Games-Academy/comp110-journal/wiki/When-does-a-physical-system-compute%3F)
 
+Computing is a high level process of a physical system. With quantum and biological computers becoming more and more useful its been noted than little to no research has been performed to determine if a physical system is a computer or not. This has lead to a lot of confusion as to whether every physical event can be classified as a computation.
 
 [Second Journal](https://github.com/Falmouth-Games-Academy/comp110-journal/wiki/Experimental-Investigations-of-the-Utility-of-Detailed-Flowcharts-in-Programming)
 
