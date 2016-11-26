@@ -7,9 +7,11 @@ A physical computation is defined as a physical system performing internal inter
 
 What is the link between the two?
 
-How does a abstract theory interact with a physical system?
+How does an abstract theory interact with a physical system?
 
 The need for physical representations/examples to explain abstract ideas and theories
+
+For my research into this I looked into the other possibilities of a computer. From DNA to nuclear spin, as long as 1 or 0 can be manipulated then standard computing constructs can be applied.
 
 #BibTeX cite courtesy of Google Scholar
 
