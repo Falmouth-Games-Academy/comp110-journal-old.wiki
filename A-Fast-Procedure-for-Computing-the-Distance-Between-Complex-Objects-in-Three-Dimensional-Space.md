@@ -6,6 +6,8 @@ Can be applied to a "complex family of shape models"
 
 "Objects are subject to changes in position and orientation", such as in video games
 
+This GJK method is used in robotics, rigid body, fluid, cloth, and collision mechanics.
+
 #BibTeX cite courtesy of Google Scholar
 
 @article{gilbert1988fast,
