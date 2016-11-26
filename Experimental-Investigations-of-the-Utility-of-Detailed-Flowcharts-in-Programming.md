@@ -13,6 +13,10 @@ In all five of the experiments, whether testing the composition, comprehension, 
 #Impressions
 It seems that whilst flowcharts may be of help with high-level composition, they do not enhance an individual’s comprehension of a programming task. Therefore, it may be possible for individuals to write the program and one’s similar, but transferring their knowledge to other coding tasks may be hindered by a lack of understanding at a lower level. More experiments with professional programmers who have a better understanding of flowcharts may provide a different result.
 
+Also it's important to note that these experiments were upon student programmers of a similar low experience. I can't remember where but I found a paper questioning if the same results would be seen using highly experienced programmers?
+
+I also mentioned the application of high level pseudo code is useful in game developing companies where they have a non standard library or specific unusual game engine that not everyone would be familiar with.
+
 #BibTeX cite courtesy of Google Scholar
 
 @article{shneiderman1977experimental,
