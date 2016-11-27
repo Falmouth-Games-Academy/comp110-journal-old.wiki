@@ -9,6 +9,20 @@ They then go on to show how others in the field had a differing opinion about th
 
 #Experiments
 In all five of the experiments, whether testing the composition, comprehension, debugging and/or modification skills in university students, they found no significant positive or negative advantages in the use of flowcharts. In one sample, the non-flowchart group outperformed those using flowcharts. It was also observed, in experiment 2, that the subjects rarely made use of the provided flowcharts.
+
+#General Overview
+Utilising flow charts to teach people is pointless as only the original creator understands them
+
+Easier to create programs - results did not match what was previously proposed as both groups preformed basically the same.
+
+Believed before that having a flowchart makes it easier to comprehend programs but their results didn't find this too be true
+
+Helps visually for a short period of time but doesn't help with remembering
+
+Debugging test found no difference along with comprehension of a program
+
+Comprehension again found that having the actual program is more useful than a flowchart and having "redundant info" may hinder the user in understanding the program
+
  
 #Impressions
 It seems that whilst flowcharts may be of help with high-level composition, they do not enhance an individual’s comprehension of a programming task. Therefore, it may be possible for individuals to write the program and one’s similar, but transferring their knowledge to other coding tasks may be hindered by a lack of understanding at a lower level. More experiments with professional programmers who have a better understanding of flowcharts may provide a different result.
