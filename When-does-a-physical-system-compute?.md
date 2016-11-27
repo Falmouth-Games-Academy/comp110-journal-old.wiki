@@ -16,6 +16,8 @@ For my research into this I looked into the other possibilities of a computer. F
 "_This is how we can escape from falling into the trap of ‘everything is information’ or ‘the universe is a computer’: a system may potentially be a computer, but without an encode and a decode step it is just a physical system._"
 * From what I understood, this states that a physical system only computes assuming it is encoding and decoding abstract data and programs, and only when it is strictly executing this form of action.
 
+You can take Hieroglyphics or Morse code as an example. These are both encoded languages, they have a meaning but it is hidden behind a code. The human reading these encoded languages acts as the computer translating this code into an abstract result which can be interpreted.
+
 #BibTeX cite courtesy of Google Scholar
 
 @inproceedings{horsman2014does,
