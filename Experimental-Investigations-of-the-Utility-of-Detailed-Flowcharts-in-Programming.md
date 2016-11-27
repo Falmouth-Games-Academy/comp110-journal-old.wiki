@@ -17,6 +17,8 @@ Also it's important to note that these experiments were upon student programmers
 
 I also mentioned the application of high level pseudo code is useful in game developing companies where they have a non standard library or specific unusual game engine that not everyone would be familiar with.
 
+Are flowcharts really worth it? I personally believe they're only really useful when doing a program that is complex or if you're a new programmer who is just getting to grips with it, like the paper suggests there was little difference between teams who did and did not use a flowchart. Some people might find it easier to have it all down on a bit of paper so they can see what they new to do.
+
 #BibTeX cite courtesy of Google Scholar
 
 @article{shneiderman1977experimental,
