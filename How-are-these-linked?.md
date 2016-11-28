@@ -10,6 +10,8 @@ A link between "Experimental Investigations of the Utility of Detailed Flowchart
 
 I would also add that two of the papers, "Experimental Investigations of the Utility of Detailed Flowcharts in Programming " and "Go To Statement Considered Harmful" are linked in the sense that they both argue against a common point or method in computing, with Mr Dijkstra saying that the commonly used "Go To" statement, although widely used in the creation of programs at the time, was harmful to the overall readability of the programming, while Mr Shneiderman argues that the inclusion of Flowcharts when working with programs doesn't help people to understand the program, and in fact can sometimes actually hinder it. 
 
+I believe these papers are all looking onward on how to make Computing more efficient and trying to gain knowledge of how computing will progress. For example, Scheinderman 'Experimental Investigations of the Utility of Detailed Flowcharts in Programming' in is trying to support the claim that flowcharts will assist with programming errors, whereas the fourth paper is trying to eliminate go to statements as a way of progressing. Almost all papers I came across have the same mindset of what is going to more efficient through experiments and findings.
+
 #### Good Industry Practice
 I would like to suggest that, all of these papers are linked as in the sense of good industry practice. 
 
