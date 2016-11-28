@@ -28,6 +28,10 @@ They then introduce the reader to the idea of representation relation as a base 
 Representation relation compares the physical processes to mathematically described computations(abstract). It then uses this idea to define when a physical process is being used in such a relation. This is stated to need the notion of computational entity meaning it is ‘dealing with questions of representation’ which for some parts are subjective.
 In this paper they are trying to solve the subjective ideology behind computational entity.
 
+Clare Horsman asks the question: ‘When does a physical system compute?’.
+She explains how organic computers are untrustworthy as they are more likely to make molecular mistakes than digital systems which already make errors.
+I would argue that this is irrelevant in gaming, particularly Artificial Intelligence. Having errors present in game which causes the A.I to malfunction and behave incorrectly due to mistakes on a molecular level within the system works to the advantage of the developer. 
+Intelligence as we know it, is adapting to a situation and learning from it, so from the perspective of the player, it will seem as if the system is learning from its mistake.
 
 #BibTeX cite courtesy of Google Scholar
 
