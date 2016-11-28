@@ -18,7 +18,7 @@ For my research into this I looked into the other possibilities of a computer. F
 
 You can take Hieroglyphics or Morse code as an example. These are both encoded languages, they have a meaning but it is hidden behind a code. The human reading these encoded languages acts as the computer translating this code into an abstract result which can be interpreted.
 
-A brief view on ‘When does a physical system compute?’
+#A brief view on ‘When does a physical system compute?’
 
 One of the first ideas that the paper introduces to the reader is about what a computer actually is and when this physical system computes. It debates the answer that everything that exists is performing a computation by virtue of its existence but argues against this conclusion stating that it makes the ‘notion of physical computation become empty’.
 I agree with the idea of the statement as by stating that every physical item is performing a computation the idea of computation is made trivial and worthless.
