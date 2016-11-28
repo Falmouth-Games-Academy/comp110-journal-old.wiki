@@ -2,7 +2,7 @@
 #Topics Covered
 Presents a way of computing the "Euclidean" distance ( the length of a shortest line segment joining the two objects) between objects in 3D space.
 
-** Use in video games **
+**Use in video games**
 * This algorithm could be useful in video games to calculate the Euclidean distance between virtual 3D objects. For example it can be used to calculate the "straight line" distance between the player and a waypoint set by the player in an open world game such as Skyrim. 
 
 **Can be applied to a "complex family of shape models"**
