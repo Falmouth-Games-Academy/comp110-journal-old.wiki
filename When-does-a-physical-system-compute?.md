@@ -33,6 +33,8 @@ She explains how organic computers are untrustworthy as they are more likely to 
 I would argue that this is irrelevant in gaming, particularly Artificial Intelligence. Having errors present in game which causes the A.I to malfunction and behave incorrectly due to mistakes on a molecular level within the system works to the advantage of the developer. 
 Intelligence as we know it, is adapting to a situation and learning from it, so from the perspective of the player, it will seem as if the system is learning from its mistake.
 
+The author built a framework that will help them to find out the relationship between a computer and computation, the author does this by using abstract definition and physical entity. The author uses these two concepts to look at the relationship between physics and computing, the author then uses these two concepts to define physical computation.
+
 #BibTeX cite courtesy of Google Scholar
 
 @inproceedings{horsman2014does,
